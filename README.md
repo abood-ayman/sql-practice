@@ -32,7 +32,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `transactions_acid.md`: ACID, with real output for COMMIT, ROLLBACK and a CHECK constraint refusing a bad update.
 - `null_handling.md`: NULL, with real output for IS NULL, COUNT(*) vs COUNT(col), AVG, COALESCE and SUM of only NULLs.
 - `query_optimization_checklist.md`: five checks with real EXPLAIN QUERY PLAN output (SCAN vs SEARCH, index on the filter column, function on a column, leading wildcard, covering index).
+- `joins_cheat_sheet.md`: INNER vs LEFT JOIN, finding rows with no match, finding orphans, and COUNT(*) vs COUNT(col) after a LEFT JOIN, each with real output.
 
 ## Small project (`records_db/`)
 - `records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
-- `records_queries.sql`: 10 example queries on it, from SELECT and WHERE to GROUP BY, JOIN and HAVING.
