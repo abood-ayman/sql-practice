@@ -1,4 +1,4 @@
--- Exercise 11: date ranges and gaps (SQLite)
+-- Exercise 12: shift gaps and streaks per worker (SQLite)
 -- Made-up practice data. AI-written example, tested in sqlite3. I am learning SQL.
 
 DROP TABLE IF EXISTS shifts;
