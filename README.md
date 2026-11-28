@@ -13,6 +13,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `records_db/records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
 - `records_db/records_queries.sql`: 10 example queries on it, from SELECT and WHERE to GROUP BY, JOIN and HAVING. Written with AI help as study examples and tested in SQLite.
 - `notes/sql_study_notes.md`: AI-assisted study notes on six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
+- `notes/database_design_basics.md`: AI-assisted study notes on keys and normalization (1NF to 3NF), with a before and after example tested in SQLite.
 - `exercises/01_joins_subqueries.sql`: 6 JOIN and subquery practice queries on the records database (INNER and LEFT JOIN, IS NULL, IN, subquery in WHERE). Written with AI help, tested in SQLite.
 - `exercises/02_case_union_window.sql`: 6 practice queries on CASE, DISTINCT, UNION and window functions (running total, RANK). Written with AI help, tested in SQLite.
 - `exercises/03_constraints_index_tx.sql`: CHECK and FOREIGN KEY constraints, an index with EXPLAIN QUERY PLAN, and a transaction with ROLLBACK. Written with AI help, tested in SQLite.
