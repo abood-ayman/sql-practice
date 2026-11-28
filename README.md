@@ -28,10 +28,9 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `14_duplicates.sql`: finding duplicates with GROUP BY and HAVING, ROW_NUMBER to number them, deleting all but the lowest id, and a UNIQUE index that stops new ones (the last statement fails on purpose).
 - `15_nth_highest.sql`: second highest overall (subquery and LIMIT/OFFSET), second highest per course with DENSE_RANK, and RANK vs DENSE_RANK on ties.
 - `16_clean_messy_text.sql`: cleaning hand-typed data with TRIM, upper/lower, substr, instr, replace and CASE (one clean site name, a number from "5 units", one date format, rows with no usable quantity).
+- `17_running_totals_moving_avg.sql`: running total, 3-day moving average with a ROWS frame, change and percent change with LAG, share of total with SUM() OVER (), and days above average.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
 - `database_design_basics.md`: keys and normalization (1NF to 3NF), with a before and after example.
 - `indexes_explain.md`: indexes, with real EXPLAIN QUERY PLAN output (SCAN vs SEARCH USING INDEX).
-- `transactions_acid.md`: ACID, with real output for COMMIT, ROLLBACK and a CHECK constraint refusing a bad update.
-- `null_handling.md`: NULL, with real output for IS NULL, COUNT(*) vs COUNT(col), AVG, COALESCE and SUM of only NULLs.
