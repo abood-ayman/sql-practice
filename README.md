@@ -22,6 +22,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `08_selfjoin_exists_sets.sql`: 6 queries on self join, EXISTS and NOT EXISTS, INTERSECT and EXCEPT.
 - `09_pivot_topn.sql`: 6 queries on CASE pivots, pass rate percent, top 1 per group, LIMIT/OFFSET and share of total.
 - `10_triggers_generated.sql`: a generated column, an audit-log trigger on qty changes, and a trigger that refuses a bad price (the last statement fails on purpose).
+- `11_date_ranges_and_gaps.sql`: 3 queries on a date range (end excluded), gaps between shifts with LAG and julianday, and consecutive-day streaks (date minus ROW_NUMBER).
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
@@ -33,18 +34,3 @@ My SQL and database learning log. I'm a Management Information Systems student l
 ## Small project (`records_db/`)
 - `records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
 - `records_queries.sql`: 10 example queries on it, from SELECT and WHERE to GROUP BY, JOIN and HAVING.
-
-Try it:
-```
-sqlite3 records.db < records_db/records_project.sql
-sqlite3 -header records.db < records_db/records_queries.sql
-```
-
-## Learning sources
-- Microsoft Learn: Database Fundamentals and the "Get started querying with Transact-SQL" path.
-- Database Development course on Maharah Tech.
-
-## Status
-Learning in progress.
-
-Tool: SQLite (free).
