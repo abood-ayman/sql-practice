@@ -24,6 +24,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `10_triggers_generated.sql`: a generated column, an audit-log trigger on qty changes, and a trigger that refuses a bad price (the last statement fails on purpose).
 - `11_date_ranges_gaps.sql`: 6 queries on date ranges, days between dates, monthly totals, missing days with a recursive calendar, gaps with LAG, and last 3 days relative to the newest row.
 - `12_shift_gaps_streaks.sql`: 3 queries per worker on a date range (end excluded), gaps between shifts with LAG and julianday, and consecutive-day streaks (date minus ROW_NUMBER).
+- `13_three_table_report.sql`: a three-table report (sites, daily reports, inspections) with LEFT JOINs that keep empty sites, a pre-summed subquery so units are not counted twice, pass rate with NULLIF, and EXISTS.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
