@@ -27,6 +27,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `13_three_table_report.sql`: a three-table report (sites, daily reports, inspections) with LEFT JOINs that keep empty sites, a pre-summed subquery so units are not counted twice, pass rate with NULLIF, and EXISTS.
 - `14_duplicates.sql`: finding duplicates with GROUP BY and HAVING, ROW_NUMBER to number them, deleting all but the lowest id, and a UNIQUE index that stops new ones (the last statement fails on purpose).
 - `15_nth_highest.sql`: second highest overall (subquery and LIMIT/OFFSET), second highest per course with DENSE_RANK, and RANK vs DENSE_RANK on ties.
+- `16_clean_messy_text.sql`: cleaning hand-typed data with TRIM, upper/lower, substr, instr, replace and CASE (one clean site name, a number from "5 units", one date format, rows with no usable quantity).
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
@@ -34,4 +35,3 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `indexes_explain.md`: indexes, with real EXPLAIN QUERY PLAN output (SCAN vs SEARCH USING INDEX).
 - `transactions_acid.md`: ACID, with real output for COMMIT, ROLLBACK and a CHECK constraint refusing a bad update.
 - `null_handling.md`: NULL, with real output for IS NULL, COUNT(*) vs COUNT(col), AVG, COALESCE and SUM of only NULLs.
-- `query_optimization_checklist.md`: five checks with real EXPLAIN QUERY PLAN output (SCAN vs SEARCH, index on the filter column, function on a column, leading wildcard, covering index).
