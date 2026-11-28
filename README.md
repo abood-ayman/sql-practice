@@ -15,6 +15,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `notes/sql_study_notes.md`: AI-assisted study notes on six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
 - `exercises/01_joins_subqueries.sql`: 6 JOIN and subquery practice queries on the records database (INNER and LEFT JOIN, IS NULL, IN, subquery in WHERE). Written with AI help, tested in SQLite.
 - `exercises/02_case_union_window.sql`: 6 practice queries on CASE, DISTINCT, UNION and window functions (running total, RANK). Written with AI help, tested in SQLite.
+- `exercises/03_constraints_index_tx.sql`: CHECK and FOREIGN KEY constraints, an index with EXPLAIN QUERY PLAN, and a transaction with ROLLBACK. Written with AI help, tested in SQLite.
 
 Try it:
 ```
