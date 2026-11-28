@@ -29,8 +29,8 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `15_nth_highest.sql`: second highest overall (subquery and LIMIT/OFFSET), second highest per course with DENSE_RANK, and RANK vs DENSE_RANK on ties.
 - `16_clean_messy_text.sql`: cleaning hand-typed data with TRIM, upper/lower, substr, instr, replace and CASE (one clean site name, a number from "5 units", one date format, rows with no usable quantity).
 - `17_running_totals_moving_avg.sql`: running total, 3-day moving average with a ROWS frame, change and percent change with LAG, share of total with SUM() OVER (), and days above average.
+- `18_data_quality_checks.sql`: checks that find bad data before a report is trusted: NULL counts, negative quantities, orphan rows, dates out of range, possible duplicates, and one summary count.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
 - `database_design_basics.md`: keys and normalization (1NF to 3NF), with a before and after example.
-- `indexes_explain.md`: indexes, with real EXPLAIN QUERY PLAN output (SCAN vs SEARCH USING INDEX).
