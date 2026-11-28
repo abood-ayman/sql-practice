@@ -13,6 +13,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `records_db/records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
 - `records_db/records_queries.sql`: 10 example queries on it, from SELECT and WHERE to GROUP BY, JOIN and HAVING. Written with AI help as study examples and tested in SQLite.
 - `notes/sql_study_notes.md`: AI-assisted study notes on six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
+- `exercises/01_joins_subqueries.sql`: 6 JOIN and subquery practice queries on the records database (INNER and LEFT JOIN, IS NULL, IN, subquery in WHERE). Written with AI help, tested in SQLite.
 
 Try it:
 ```
