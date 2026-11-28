@@ -8,11 +8,22 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - Week 3: relationships between tables and JOIN.
 - Week 4: a small records-tracking database (sites, daily reports, units) with 10 queries.
 
+## What is in this repo
+- `exercises/00_setup.sql`: first two practice tables and two starter exercises.
+- `records_db/records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
+- `records_db/records_queries.sql`: 10 example queries on it, from SELECT and WHERE to GROUP BY, JOIN and HAVING. Written with AI help as study examples and tested in SQLite.
+
+Try it:
+```
+sqlite3 records.db < records_db/records_project.sql
+sqlite3 -header records.db < records_db/records_queries.sql
+```
+
 ## Learning sources
 - Microsoft Learn: Database Fundamentals and the "Get started querying with Transact-SQL" path.
 - Database Development course on Maharah Tech.
 
 ## Status
-Just started. Exercises will be added in the `exercises/` folder as I finish them.
+Learning in progress. I will add my own solved exercises as I finish them.
 
-Tool: SQLite (free). All data here is made-up practice data.
+Tool: SQLite (free).
