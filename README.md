@@ -21,6 +21,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `exercises/05_groupby_having_window.sql`: 7 practice queries on GROUP BY, HAVING (vs WHERE), LAG, window SUM and ROW_NUMBER in a CTE. Written with AI help, tested in SQLite.
 - `notes/indexes_explain.md`: AI-assisted study notes on indexes, with real EXPLAIN QUERY PLAN output (SCAN vs SEARCH USING INDEX) from SQLite. Made-up data.
 - `exercises/06_views_cte.sql`: 5 practice queries on a VIEW, CTEs (average, best day per site with ROW_NUMBER) and a recursive CTE. Written with AI help, tested in SQLite.
+- `notes/transactions_acid.md`: AI-assisted study notes on ACID, with real SQLite output for COMMIT, ROLLBACK and a CHECK constraint refusing a bad update. Made-up data.
 
 Try it:
 ```
