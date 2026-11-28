@@ -26,6 +26,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `database_design_basics.md`: keys and normalization (1NF to 3NF), with a before and after example.
 - `indexes_explain.md`: indexes, with real EXPLAIN QUERY PLAN output (SCAN vs SEARCH USING INDEX).
 - `transactions_acid.md`: ACID, with real output for COMMIT, ROLLBACK and a CHECK constraint refusing a bad update.
+- `null_handling.md`: NULL, with real output for IS NULL, COUNT(*) vs COUNT(col), AVG, COALESCE and SUM of only NULLs.
 
 ## Small project (`records_db/`)
 - `records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
