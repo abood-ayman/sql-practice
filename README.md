@@ -19,6 +19,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `05_groupby_having_window.sql`: 7 queries on GROUP BY, HAVING (vs WHERE), LAG, window SUM and ROW_NUMBER in a CTE.
 - `06_views_cte.sql`: 5 queries on a VIEW, CTEs (average, best day per site with ROW_NUMBER) and a recursive CTE.
 - `07_insert_update_delete.sql`: 6 steps on INSERT, UPDATE with WHERE, upsert (ON CONFLICT), INSERT ... SELECT and DELETE.
+- `08_selfjoin_exists_sets.sql`: 6 queries on self join, EXISTS and NOT EXISTS, INTERSECT and EXCEPT.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
