@@ -21,6 +21,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `07_insert_update_delete.sql`: 6 steps on INSERT, UPDATE with WHERE, upsert (ON CONFLICT), INSERT ... SELECT and DELETE.
 - `08_selfjoin_exists_sets.sql`: 6 queries on self join, EXISTS and NOT EXISTS, INTERSECT and EXCEPT.
 - `09_pivot_topn.sql`: 6 queries on CASE pivots, pass rate percent, top 1 per group, LIMIT/OFFSET and share of total.
+- `10_triggers_generated.sql`: a generated column, an audit-log trigger on qty changes, and a trigger that refuses a bad price (the last statement fails on purpose).
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
