@@ -80,6 +80,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 - `57_savepoints.sql`: transactions with SAVEPOINT, ROLLBACK TO and RELEASE, undoing part of a transaction, and carrying on after a failed CHECK. SQL Server's SAVE TRANSACTION is named but not run.
 - `58_missing_ids.sql`: finding gaps in an id sequence (MAX vs COUNT check, gap starts, gap ranges with LEAD, every missing id with a recursive CTE).
 - `59_compare_to_group_average.sql`: comparing each row to its group's average three ways (window, correlated subquery, join to a grouped table), with the same answer each time, and the one-person-group gotcha.
+- `60_cross_join_missing_reports.sql`: CROSS JOIN to build every site and day combination, LEFT JOIN to find which daily reports are missing, and a completion percent per site.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
