@@ -25,7 +25,7 @@ The exercises below are numbered in the order I wrote them. To study them in ord
 2. **Reporting and windows:** 02, 09, 13, 17, 20, 23, 28, 30, 33, 35, 37, 44, 47, 50, 53, 59, 67, 69.
 3. **Data quality and change:** 14, 16, 18, 24, 29, 31, 42, 51, 58, 64, 65, 66, 68, then 72, 73 and 74 (copy checks, PASS/FAIL, checks as views).
 4. **Time and sequences:** 11, 12, 34, 38, 55, then 70 and 71 (sessions and session metrics).
-5. **Interview and SQL Server prep:** 15, 27, 45, 46, 48, 62, 63, 75, with `notes/sql_quiz_gotchas.md`, `notes/clause_order_notes.md`, `notes/indexes_explain.md`, `notes/query_optimization_checklist.md` and `notes/sql_server_vs_sqlite.md` (SQL Server side not run yet).
+5. **Interview and SQL Server prep:** 15, 27, 45, 46, 48, 62, 63, 75, 76, with `notes/sql_quiz_gotchas.md`, `notes/clause_order_notes.md`, `notes/indexes_explain.md`, `notes/query_optimization_checklist.md` and `notes/sql_server_vs_sqlite.md` (SQL Server side not run yet).
 
 ## Practice exercises (`exercises/`)
 - `00_setup.sql`: first two practice tables and two starter exercises.
@@ -104,6 +104,7 @@ The exercises below are numbered in the order I wrote them. To study them in ord
 - `73_checks_pass_fail.sql`: builds on 72 and 18. Many data checks in one query with PASS or FAIL per check and an overall result, plus testing the checks against bad data.
 - `74_checks_in_a_view.sql`: builds on 73 and 64. Save data checks as views so one SELECT shows the current state, fix the data and watch it flip to PASS, and change a rule on purpose.
 - `75_composite_index_order.sql`: builds on 03 and the indexes notes. Column order in a composite index with real EXPLAIN QUERY PLAN output: SEARCH for the first column, SCAN when only the second is used, and the fix.
+- `76_covering_index.sql`: builds on 75 and 03. A covering index (plan says COVERING vs plain SEARCH USING INDEX), adding columns to cover a query, the cost of wider indexes, and dropping one that is no longer needed. SQL Server INCLUDE noted, not run.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
