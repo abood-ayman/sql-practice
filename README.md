@@ -72,6 +72,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 - `49_unique_and_partial_index.sql`: UNIQUE constraints, several NULLs allowed in a UNIQUE column, composite UNIQUE, and a partial unique index (one active row per customer).
 - `50_top_n_with_ties.sql`: ROW_NUMBER vs RANK vs DENSE_RANK on ties, LIMIT cutting through a tie, and top N including ties (like TOP N WITH TIES in SQL Server).
 - `51_split_csv_recursive_cte.sql`: splitting a comma-separated column into rows with a recursive CTE, counting the pieces, and the cleaner design (a separate tags table).
+- `52_median_without_median.sql`: median in SQLite (no MEDIAN function) with LIMIT/OFFSET and with ROW_NUMBER per group, compared to the average. SQL Server's PERCENTILE_CONT is mentioned but not run.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
