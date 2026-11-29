@@ -61,6 +61,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `47_case_pivot.sql`: CASE WHEN labels, a pivot with SUM(CASE ...) (rows to columns), counting with CASE, and NULL vs 0 when there is no ELSE.
 - `48_join_fan_out.sql`: DISTINCT and COUNT(DISTINCT), the fan-out mistake where a JOIN repeats rows and inflates a SUM (180 becomes 410), and two fixes (aggregate first, or EXISTS).
 - `49_unique_and_partial_index.sql`: UNIQUE constraints, several NULLs allowed in a UNIQUE column, composite UNIQUE, and a partial unique index (one active row per customer).
+- `50_top_n_with_ties.sql`: ROW_NUMBER vs RANK vs DENSE_RANK on ties, LIMIT cutting through a tie, and top N including ties (like TOP N WITH TIES in SQL Server).
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
