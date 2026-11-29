@@ -43,6 +43,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `29_bulk_update_from_table.sql`: fixing many rows from another table safely: preview with a join, find fixes that match nothing, UPDATE ... FROM, the older correlated-subquery update with WHERE EXISTS, and a final check.
 - `30_running_total_by_group.sql`: running total that restarts per group with SUM() OVER (PARTITION BY ... ORDER BY ...), share of the group total so far, running max, and the gotcha when ORDER BY is missing inside OVER.
 - `31_upsert_on_conflict.sql`: insert-or-update with INSERT ... ON CONFLICT DO UPDATE, adding to an existing value, updating only when the new row is newer, INSERT OR IGNORE, and why INSERT OR REPLACE can lose columns.
+- `32_new_vs_returning.sql`: split each month's customers into new and returning with MIN() per customer and a join, find customers who did not come back, and COUNT(*) versus COUNT(DISTINCT).
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
