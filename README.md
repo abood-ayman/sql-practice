@@ -32,6 +32,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `18_data_quality_checks.sql`: checks that find bad data before a report is trusted: NULL counts, negative quantities, orphan rows, dates out of range, possible duplicates, and one summary count.
 - `19_correlated_subqueries.sql`: correlated subqueries: above the team average, top of each team, team average beside each row, count of people paid more, NOT EXISTS, and the same result with a window function.
 - `20_first_last_per_group.sql`: first and last visit per client with MIN/MAX, the whole latest row with ROW_NUMBER and with a correlated subquery, first vs last amount side by side, and clients who came back.
+- `21_buckets_histogram.sql`: grade bands with CASE (NULL gets its own label), counts per band, a text histogram with printf and replace, pass percent that ignores NULL, and HAVING on bands.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
