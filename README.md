@@ -45,6 +45,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `31_upsert_on_conflict.sql`: insert-or-update with INSERT ... ON CONFLICT DO UPDATE, adding to an existing value, updating only when the new row is newer, INSERT OR IGNORE, and why INSERT OR REPLACE can lose columns.
 - `32_new_vs_returning.sql`: split each month's customers into new and returning with MIN() per customer and a join, find customers who did not come back, and COUNT(*) versus COUNT(DISTINCT).
 - `33_filter_conditional_counts.sql`: several counts and rates in one query with CASE inside SUM and the FILTER clause, percent closed, averages over closed rows only, and COUNT(*) versus COUNT(column) with NULLs.
+- `34_date_math_sqlite.sql`: date math in SQLite: days between with julianday, late days, overdue checks, adding days and months, month start and end, week buckets, and the month-end rollover gotcha.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
