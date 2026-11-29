@@ -93,6 +93,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 - `70_sessionize_clicks.sql`: group click events into sessions (new session after a gap of more than 30 minutes) with LAG, a start flag and a running SUM, plus the float rounding caveat.
 - `71_session_metrics.sql`: builds on 70. Session length, bounce rate (one-click sessions) and sessions per user from a sessions view, plus why averaging with and without one-click sessions gives different numbers.
 - `72_validate_copy.sql`: builds on 68, 24 and 18. Prove a copy is right: row counts, totals, missing rows, changed rows and extra rows, with the NULL-safe IS NOT comparison.
+- `73_checks_pass_fail.sql`: builds on 72 and 18. Many data checks in one query with PASS or FAIL per check and an overall result, plus testing the checks against bad data.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
