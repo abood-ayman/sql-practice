@@ -35,6 +35,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `21_buckets_histogram.sql`: grade bands with CASE (NULL gets its own label), counts per band, a text histogram with printf and replace, pass percent that ignores NULL, and HAVING on bands.
 - `22_recursive_hierarchy.sql`: a who-reports-to-whom table walked with recursive CTEs: direct reports with a self join, the whole tree with level and path, everyone under one person, the chain of bosses above one person, and team size per person.
 - `23_ntile_percent_rank.sql`: NTILE quartiles, uneven group sizes (3, 3, 2), PERCENT_RANK and CUME_DIST with ties, and picking the top and bottom quartile.
+- `24_reconcile_two_lists.sql`: comparing two lists like two spreadsheets: items only in one, same item with a different quantity, and one status report built without FULL JOIN (LEFT JOIN plus UNION ALL).
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
