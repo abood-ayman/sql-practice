@@ -38,6 +38,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `24_reconcile_two_lists.sql`: comparing two lists like two spreadsheets: items only in one, same item with a different quantity, and one status report built without FULL JOIN (LEFT JOIN plus UNION ALL).
 - `25_foreign_keys_on_delete.sql`: foreign keys with RESTRICT, CASCADE and SET NULL on delete, PRAGMA foreign_keys = ON, and PRAGMA foreign_key_check (two statements fail on purpose).
 - `26_group_concat_lists.sql`: one text list per group with GROUP_CONCAT, why the order inside the list is not guaranteed, DISTINCT (default separator only), listing with levels, and why searching a list in one cell with LIKE is a trap.
+- `27_in_exists_join_same_answer.sql`: IN, EXISTS and JOIN asking the same question, why a JOIN repeats rows, and why NOT IN returns nothing when the subquery has a NULL (NOT EXISTS and a NULL filter fix it).
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
