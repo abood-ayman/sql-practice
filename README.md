@@ -22,7 +22,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 ## Tracks (suggested study order)
 The exercises below are numbered in the order I wrote them. To study them in order of difficulty, follow a track. Numbers are exercise files; a few belong to more than one track. New files from 71 on say "Builds on" and "Next" at the top.
 1. **Foundations:** 00, 01, 03, 04, 05, 07, 08, 25, 36, 49, with `notes/sql_study_notes.md`, `notes/joins_cheat_sheet.md` and `notes/database_design_basics.md`.
-2. **Reporting and windows:** 02, 09, 13, 17, 20, 23, 28, 30, 33, 35, 37, 44, 47, 50, 53, 59, 67, 69, 82, 83.
+2. **Reporting and windows:** 02, 09, 13, 17, 20, 23, 28, 30, 33, 35, 37, 44, 47, 50, 53, 59, 67, 69, 82, 83 (see `notes/reporting_and_windows_recap.md`).
 3. **Data quality and change:** 14, 16, 18, 24, 29, 31, 42, 51, 58, 64, 65, 66, 68, then 72, 73 and 74 (copy checks, PASS/FAIL, checks as views).
 4. **Time and sequences:** 11, 12, 34, 38, 55, then 70, 71, 78, 79, 80 and 81 (see `notes/time_and_sequences_recap.md`; sessions, session metrics, sessions by country, sessions per day, 7-day moving average, week over week).
 5. **Interview and SQL Server prep:** 15, 27, 45, 46, 48, 62, 63, 75, 76, 77, with `notes/sql_quiz_gotchas.md`, `notes/clause_order_notes.md`, `notes/indexes_explain.md`, `notes/query_optimization_checklist.md` and `notes/sql_server_vs_sqlite.md` (SQL Server side not run yet).
@@ -125,6 +125,7 @@ The exercises below are numbered in the order I wrote them. To study them in ord
 - `clause_order_notes.md`: what runs first in a query (WHERE before GROUP BY before HAVING), why an aggregate cannot go in WHERE, and where aliases work in SQLite, each with real output.
 - `sql_server_vs_sqlite.md`: common differences between SQL Server (T-SQL) and SQLite (TOP vs LIMIT, ISNULL, LEN, DATEDIFF, IDENTITY). The SQLite side was run; the SQL Server side is not run here and is marked to check against the Microsoft docs.
 - `time_and_sequences_recap.md`: a guide to the time-and-sequences track: which exercise to open for which question, the one-row-per-day pattern behind them, and what is not covered yet (time zones, SQL Server date functions).
+- `reporting_and_windows_recap.md`: a guide to the reporting track: which exercise answers which question, the one-row-per-thing pattern, and the common gotchas (row multiplication, integer division, window before WHERE).
 
 ## Small project (`records_db/`)
 - `records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
