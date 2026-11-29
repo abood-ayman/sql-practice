@@ -82,6 +82,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 - `59_compare_to_group_average.sql`: comparing each row to its group's average three ways (window, correlated subquery, join to a grouped table), with the same answer each time, and the one-person-group gotcha.
 - `60_cross_join_missing_reports.sql`: CROSS JOIN to build every site and day combination, LEFT JOIN to find which daily reports are missing, and a completion percent per site.
 - `61_relational_division.sql`: find who did ALL required items two ways, GROUP BY with HAVING COUNT(DISTINCT) and double NOT EXISTS, plus a list of what each person is missing.
+- `62_keyset_pagination.sql`: paging through results with LIMIT/OFFSET and with keyset (seek) pagination, plus an example of why OFFSET can repeat rows when new data arrives.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
