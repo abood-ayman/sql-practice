@@ -41,6 +41,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `27_in_exists_join_same_answer.sql`: IN, EXISTS and JOIN asking the same question, why a JOIN repeats rows, and why NOT IN returns nothing when the subquery has a NULL (NOT EXISTS and a NULL filter fix it).
 - `28_monthly_report.sql`: a monthly report: totals per month, filling a month with no data using a recursive calendar, month-over-month change with LAG and NULLIF, quarter totals, best month and month-end dates.
 - `29_bulk_update_from_table.sql`: fixing many rows from another table safely: preview with a join, find fixes that match nothing, UPDATE ... FROM, the older correlated-subquery update with WHERE EXISTS, and a final check.
+- `30_running_total_by_group.sql`: running total that restarts per group with SUM() OVER (PARTITION BY ... ORDER BY ...), share of the group total so far, running max, and the gotcha when ORDER BY is missing inside OVER.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
