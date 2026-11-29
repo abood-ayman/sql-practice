@@ -4,6 +4,15 @@ My SQL and database learning log. I'm a Management Information Systems student l
 
 **About the AI help:** my AI assistant (Rafeeq) helps me write the practice files and notes. Each file says so, and every query was run in SQLite before it was committed. All data is made up. I am still learning, and I add my own solved exercises as I finish them.
 
+## Start here (best files first)
+1. [`notes/sql_study_notes.md`](notes/sql_study_notes.md): the basics, each query run with its real output.
+2. [`notes/joins_cheat_sheet.md`](notes/joins_cheat_sheet.md): INNER vs LEFT JOIN and finding rows with no match.
+3. [`exercises/48_join_fan_out.sql`](exercises/48_join_fan_out.sql): a common mistake where a JOIN inflates a SUM, and two fixes.
+4. [`notes/indexes_explain.md`](notes/indexes_explain.md): indexes with real EXPLAIN QUERY PLAN output.
+5. [`records_db/records_queries.sql`](records_db/records_queries.sql): 10 queries on a small records project.
+
+Everything was run in SQLite. Job ads I read mostly name SQL Server, which I have not run yet; see [`notes/sql_server_vs_sqlite.md`](notes/sql_server_vs_sqlite.md) for what I expect to differ (marked unverified).
+
 ## Plan (30 minutes a day)
 - Week 1: tables, rows, columns, primary keys. SELECT, WHERE, ORDER BY.
 - Week 2: COUNT, SUM, AVG, GROUP BY. INSERT, UPDATE, DELETE.
