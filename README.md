@@ -89,6 +89,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 - `66_collation_case.sql`: upper and lower case in comparisons, sorting and UNIQUE using COLLATE NOCASE in SQLite. Other databases differ (SQL Server collations, PostgreSQL ILIKE), not run there.
 - `67_subtotals_grand_total.sql`: a report with detail rows, subtotals per group and a grand total using UNION ALL (SQLite has no ROLLUP), a totals check, and percent of total.
 - `68_add_column_backfill.sql`: changing a table that already has data: ADD COLUMN, backfill from a lookup table, check the leftovers, and why NOT NULL needs a DEFAULT (tested in SQLite, other databases not run).
+- `69_weighted_average.sql`: the average of averages trap, the correct overall average, and a weighted average with SUM(score * weight) / SUM(weight).
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
