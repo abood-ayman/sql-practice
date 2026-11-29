@@ -60,6 +60,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `46_and_or_precedence.sql`: AND before OR and why parentheses matter, IN and NOT IN, BETWEEN including both ends, NULL in WHERE conditions, and NOT (a AND b) checked both ways.
 - `47_case_pivot.sql`: CASE WHEN labels, a pivot with SUM(CASE ...) (rows to columns), counting with CASE, and NULL vs 0 when there is no ELSE.
 - `48_join_fan_out.sql`: DISTINCT and COUNT(DISTINCT), the fan-out mistake where a JOIN repeats rows and inflates a SUM (180 becomes 410), and two fixes (aggregate first, or EXISTS).
+- `49_unique_and_partial_index.sql`: UNIQUE constraints, several NULLs allowed in a UNIQUE column, composite UNIQUE, and a partial unique index (one active row per customer).
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
