@@ -77,6 +77,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 - `54_type_affinity_sqlite.sql`: SQLite's loose column types (text in an INTEGER column, typeof, sorting and comparing mixed types) and a STRICT table. Notes how stricter systems like SQL Server differ, marked as read, not run.
 - `55_overlap_double_booking.sql`: finding overlapping date ranges (double bookings) with a self join, checking a new booking before inserting, and a trigger that refuses a clash.
 - `56_format_output_printf.sql`: formatting for reports with ROUND vs printf, leading zeros, aligned columns, building labels, and why numbers stored as text sort wrong. SQL Server equivalents are named but not run.
+- `57_savepoints.sql`: transactions with SAVEPOINT, ROLLBACK TO and RELEASE, undoing part of a transaction, and carrying on after a failed CHECK. SQL Server's SAVE TRANSACTION is named but not run.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
