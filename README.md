@@ -69,6 +69,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `joins_cheat_sheet.md`: INNER vs LEFT JOIN, finding rows with no match, finding orphans, and COUNT(*) vs COUNT(col) after a LEFT JOIN, each with real output.
 - `sql_quiz_gotchas.md`: a six-question quiz with answers run in SQLite: COUNT(*) vs COUNT(col), NULL in comparisons, NOT IN with a NULL in the subquery, and integer division.
 - `clause_order_notes.md`: what runs first in a query (WHERE before GROUP BY before HAVING), why an aggregate cannot go in WHERE, and where aliases work in SQLite, each with real output.
+- `sql_server_vs_sqlite.md`: common differences between SQL Server (T-SQL) and SQLite (TOP vs LIMIT, ISNULL, LEN, DATEDIFF, IDENTITY). The SQLite side was run; the SQL Server side is not run here and is marked to check against the Microsoft docs.
 
 ## Small project (`records_db/`)
 - `records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
