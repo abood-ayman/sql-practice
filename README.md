@@ -74,6 +74,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 - `51_split_csv_recursive_cte.sql`: splitting a comma-separated column into rows with a recursive CTE, counting the pieces, and the cleaner design (a separate tags table).
 - `52_median_without_median.sql`: median in SQLite (no MEDIAN function) with LIMIT/OFFSET and with ROW_NUMBER per group, compared to the average. SQL Server's PERCENTILE_CONT is mentioned but not run.
 - `53_cohort_retention.sql`: a simple cohort table: group users by signup month, work out months since signup, and count how many came back, as numbers and as a percent.
+- `54_type_affinity_sqlite.sql`: SQLite's loose column types (text in an INTEGER column, typeof, sorting and comparing mixed types) and a STRICT table. Notes how stricter systems like SQL Server differ, marked as read, not run.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
