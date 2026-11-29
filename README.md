@@ -47,6 +47,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `33_filter_conditional_counts.sql`: several counts and rates in one query with CASE inside SUM and the FILTER clause, percent closed, averages over closed rows only, and COUNT(*) versus COUNT(column) with NULLs.
 - `34_date_math_sqlite.sql`: date math in SQLite: days between with julianday, late days, overdue checks, adding days and months, month start and end, week buckets, and the month-end rollover gotcha.
 - `35_lag_lead_change.sql`: compare each row with the previous or next one using LAG and LEAD: change, percent change with NULLIF, trend labels, and filtering on a window result with a subquery.
+- `36_many_to_many.sql`: a many-to-many relationship with a junction table and composite primary key: joins through it, counts with LEFT JOIN, students in both of two courses, an anti-join, and the duplicate-pair error.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
