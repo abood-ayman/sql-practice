@@ -23,7 +23,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 The exercises below are numbered in the order I wrote them. To study them in order of difficulty, follow a track. Numbers are exercise files; a few belong to more than one track. New files from 71 on say "Builds on" and "Next" at the top.
 1. **Foundations:** 00, 01, 03, 04, 05, 07, 08, 25, 36, 49, with `notes/sql_study_notes.md`, `notes/joins_cheat_sheet.md` and `notes/database_design_basics.md`.
 2. **Reporting and windows:** 02, 09, 13, 17, 20, 23, 28, 30, 33, 35, 37, 44, 47, 50, 53, 59, 67, 69.
-3. **Data quality and change:** 14, 16, 18, 24, 29, 31, 42, 51, 58, 64, 65, 66, 68, then 72 and 73 (checks and PASS/FAIL).
+3. **Data quality and change:** 14, 16, 18, 24, 29, 31, 42, 51, 58, 64, 65, 66, 68, then 72, 73 and 74 (copy checks, PASS/FAIL, checks as views).
 4. **Time and sequences:** 11, 12, 34, 38, 55, then 70 and 71 (sessions and session metrics).
 5. **Interview and SQL Server prep:** 15, 27, 45, 46, 48, 62, 63, with `notes/sql_quiz_gotchas.md`, `notes/clause_order_notes.md`, `notes/indexes_explain.md`, `notes/query_optimization_checklist.md` and `notes/sql_server_vs_sqlite.md` (SQL Server side not run yet).
 
@@ -102,6 +102,7 @@ The exercises below are numbered in the order I wrote them. To study them in ord
 - `71_session_metrics.sql`: builds on 70. Session length, bounce rate (one-click sessions) and sessions per user from a sessions view, plus why averaging with and without one-click sessions gives different numbers.
 - `72_validate_copy.sql`: builds on 68, 24 and 18. Prove a copy is right: row counts, totals, missing rows, changed rows and extra rows, with the NULL-safe IS NOT comparison.
 - `73_checks_pass_fail.sql`: builds on 72 and 18. Many data checks in one query with PASS or FAIL per check and an overall result, plus testing the checks against bad data.
+- `74_checks_in_a_view.sql`: builds on 73 and 64. Save data checks as views so one SELECT shows the current state, fix the data and watch it flip to PASS, and change a rule on purpose.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
