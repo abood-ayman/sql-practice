@@ -23,7 +23,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 The exercises below are numbered in the order I wrote them. To study them in order of difficulty, follow a track. Numbers are exercise files; a few belong to more than one track. New files from 71 on say "Builds on" and "Next" at the top.
 1. **Foundations:** 00, 01, 03, 04, 05, 07, 08, 25, 36, 49, with `notes/sql_study_notes.md`, `notes/joins_cheat_sheet.md` and `notes/database_design_basics.md`.
 2. **Reporting and windows:** 02, 09, 13, 17, 20, 23, 28, 30, 33, 35, 37, 44, 47, 50, 53, 59, 67, 69, 82, 83 (see `notes/reporting_and_windows_recap.md`).
-3. **Data quality and change:** 14, 16, 18, 24, 29, 31, 42, 51, 58, 64, 65, 66, 68, then 72, 73 and 74 (copy checks, PASS/FAIL, checks as views).
+3. **Data quality and change:** 14, 16, 18, 24, 29, 31, 42, 51, 58, 64, 65, 66, 68, then 72, 73, 74 and 84 (copy checks, PASS/FAIL, checks as views, cleaning a messy feed).
 4. **Time and sequences:** 11, 12, 34, 38, 55, then 70, 71, 78, 79, 80 and 81 (see `notes/time_and_sequences_recap.md`; sessions, session metrics, sessions by country, sessions per day, 7-day moving average, week over week).
 5. **Interview and SQL Server prep:** 15, 27, 45, 46, 48, 62, 63, 75, 76, 77, with `notes/sql_quiz_gotchas.md`, `notes/clause_order_notes.md`, `notes/indexes_explain.md`, `notes/query_optimization_checklist.md` and `notes/sql_server_vs_sqlite.md` (SQL Server side not run yet).
 
@@ -112,6 +112,7 @@ The exercises below are numbered in the order I wrote them. To study them in ord
 - `81_week_over_week.sql`: builds on 80, 35 and 79. Compare each day with the same weekday a week earlier using LAG(..., 7), compare whole weeks, and avoid dividing by zero with NULLIF.
 - `82_funnel_conversion.sql`: builds on 33, 47 and 53. A funnel (visit, signup, order) with COUNT(DISTINCT CASE ...), step-to-step rates, a strict funnel that only counts users who did the earlier steps, and who dropped off.
 - `83_funnel_by_group.sql`: builds on 82 and 78. The strict funnel per country from a one-row-per-user view, rates guarded with NULLIF, and why a high rate on a tiny group says little.
+- `84_clean_supplier_feed.sql`: builds on 16, 14, 72 and 73. A messy made-up feed goes through views that trim, cast and give each rejected row a reason, then a clean table, then a count check that nothing vanished. Gotcha: CAST('n/a' AS REAL) is 0.0, not an error.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
