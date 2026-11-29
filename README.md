@@ -50,6 +50,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `36_many_to_many.sql`: a many-to-many relationship with a junction table and composite primary key: joins through it, counts with LEFT JOIN, students in both of two courses, an anti-join, and the duplicate-pair error.
 - `37_pareto_cumulative_share.sql`: Pareto check: revenue per customer, share of the total, cumulative share, which customers make up 80%, and the tie-breaker gotcha.
 - `38_date_series_fill_gaps.sql`: build a list of dates with a recursive CTE, LEFT JOIN data onto it so empty days show 0, find quiet days, CROSS JOIN days by pages, and the COUNT(*) gotcha.
+- `39_numeric_gotchas.sql`: number gotchas in SQLite: integer division, percentages, numbers stored as text sorting wrongly, CAST of non-numbers, ROUND versus rounded totals, and typeof().
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
