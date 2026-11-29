@@ -31,3 +31,18 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `17_running_totals_moving_avg.sql`: running total, 3-day moving average with a ROWS frame, change and percent change with LAG, share of total with SUM() OVER (), and days above average.
 - `18_data_quality_checks.sql`: checks that find bad data before a report is trusted: NULL counts, negative quantities, orphan rows, dates out of range, possible duplicates, and one summary count.
 - `19_correlated_subqueries.sql`: correlated subqueries: above the team average, top of each team, team average beside each row, count of people paid more, NOT EXISTS, and the same result with a window function.
+- `20_first_last_per_group.sql`: first and last visit per client with MIN/MAX, the whole latest row with ROW_NUMBER and with a correlated subquery, first vs last amount side by side, and clients who came back.
+
+## Study notes (`notes/`)
+- `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
+- `database_design_basics.md`: keys and normalization (1NF to 3NF), with a before and after example.
+- `indexes_explain.md`: indexes, with real EXPLAIN QUERY PLAN output (SCAN vs SEARCH USING INDEX).
+- `transactions_acid.md`: ACID, with real output for COMMIT, ROLLBACK and a CHECK constraint refusing a bad update.
+- `null_handling.md`: NULL, with real output for IS NULL, COUNT(*) vs COUNT(col), AVG, COALESCE and SUM of only NULLs.
+- `query_optimization_checklist.md`: five checks with real EXPLAIN QUERY PLAN output (SCAN vs SEARCH, index on the filter column, function on a column, leading wildcard, covering index).
+- `joins_cheat_sheet.md`: INNER vs LEFT JOIN, finding rows with no match, finding orphans, and COUNT(*) vs COUNT(col) after a LEFT JOIN, each with real output.
+- `sql_quiz_gotchas.md`: a six-question quiz with answers run in SQLite: COUNT(*) vs COUNT(col), NULL in comparisons, NOT IN with a NULL in the subquery, and integer division.
+
+## Small project (`records_db/`)
+- `records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
+- `records_queries.sql`: 10 example queries on it, from SELECT and WHERE to GROUP BY, JOIN and HAVING.
