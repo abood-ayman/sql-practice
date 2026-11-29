@@ -19,6 +19,14 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 - Week 3: relationships between tables and JOIN.
 - Week 4: a small records-tracking database (sites, daily reports, units) with 10 queries.
 
+## Tracks (suggested study order)
+The exercises below are numbered in the order I wrote them. To study them in order of difficulty, follow a track. Numbers are exercise files; a few belong to more than one track. New files from 71 on say "Builds on" and "Next" at the top.
+1. **Foundations:** 00, 01, 03, 04, 05, 07, 08, 25, 36, 49, with `notes/sql_study_notes.md`, `notes/joins_cheat_sheet.md` and `notes/database_design_basics.md`.
+2. **Reporting and windows:** 02, 09, 13, 17, 20, 23, 28, 30, 33, 35, 37, 44, 47, 50, 53, 59, 67, 69.
+3. **Data quality and change:** 14, 16, 18, 24, 29, 31, 42, 51, 58, 64, 65, 66, 68, then 72 and 73 (checks and PASS/FAIL).
+4. **Time and sequences:** 11, 12, 34, 38, 55, then 70 and 71 (sessions and session metrics).
+5. **Interview and SQL Server prep:** 15, 27, 45, 46, 48, 62, 63, with `notes/sql_quiz_gotchas.md`, `notes/clause_order_notes.md`, `notes/indexes_explain.md`, `notes/query_optimization_checklist.md` and `notes/sql_server_vs_sqlite.md` (SQL Server side not run yet).
+
 ## Practice exercises (`exercises/`)
 - `00_setup.sql`: first two practice tables and two starter exercises.
 - `01_joins_subqueries.sql`: 6 JOIN and subquery queries on the records database (INNER and LEFT JOIN, IS NULL, IN, subquery in WHERE).
