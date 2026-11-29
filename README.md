@@ -53,6 +53,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `39_numeric_gotchas.sql`: number gotchas in SQLite: integer division, percentages, numbers stored as text sorting wrongly, CAST of non-numbers, ROUND versus rounded totals, and typeof().
 - `40_custom_sorting.sql`: sorting beyond A to Z: custom order with CASE, NULLs last, several sort keys, a tie-breaker, and stable LIMIT/OFFSET pages.
 - `41_pattern_search.sql`: searching text with LIKE and GLOB, case rules, ESCAPE for real % and _, several words with OR and AND, and when an index helps (starts-with versus a leading %).
+- `42_archive_rows_safely.sql`: moving old rows to an archive table with INSERT ... SELECT and DELETE in one transaction, a count check, a safe repeat, and ROLLBACK to undo a mistake.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
