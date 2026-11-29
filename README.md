@@ -57,6 +57,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `43_range_join.sql`: joining on a range instead of equality: grade bands with BETWEEN, tiers with a lower limit only, matching events to date periods, and the overlapping-bands gotcha.
 - `44_window_frames_rows_range.sql`: window frames: the default RANGE frame with tied values versus ROWS, moving sums, the LAST_VALUE surprise, and a centered moving average.
 - `45_left_join_on_vs_where.sql`: the LEFT JOIN trap: a filter in WHERE removes unmatched rows, the same filter in ON keeps them; paid totals with 0 using COALESCE.
+- `46_and_or_precedence.sql`: AND before OR and why parentheses matter, IN and NOT IN, BETWEEN including both ends, NULL in WHERE conditions, and NOT (a AND b) checked both ways.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
