@@ -87,3 +87,4 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 ## Small project (`records_db/`)
 - `records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
 - `records_queries.sql`: 10 example queries on it, from SELECT and WHERE to GROUP BY, JOIN and HAVING.
+- `README.md` (in `records_db/`): an ER diagram of how the three tables connect, and what the project shows.
