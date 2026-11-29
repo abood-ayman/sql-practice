@@ -2,7 +2,7 @@
 
 My SQL and database learning log. I'm a Management Information Systems student learning databases and SQL step by step. This repo holds my practice exercises, study notes and a small records-tracking project.
 
-**About the AI help:** my AI assistant (Rafeeq) helps me write the practice files and notes. Each file says so, and every query was run in SQLite before it was committed. All data is made up. I am still learning, and I add my own solved exercises as I finish them.
+**About the AI help:** Rafeeq, my AI assistant, helps me write the practice files and notes. Each file says so, and every query was run in SQLite before it was committed. All data is made up. I am still learning, and I add my own solved exercises as I finish them.
 
 ## Start here (best files first)
 1. [`notes/sql_study_notes.md`](notes/sql_study_notes.md): the basics, each query run with its real output.
