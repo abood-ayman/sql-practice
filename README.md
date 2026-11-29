@@ -55,6 +55,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 - `41_pattern_search.sql`: searching text with LIKE and GLOB, case rules, ESCAPE for real % and _, several words with OR and AND, and when an index helps (starts-with versus a leading %).
 - `42_archive_rows_safely.sql`: moving old rows to an archive table with INSERT ... SELECT and DELETE in one transaction, a count check, a safe repeat, and ROLLBACK to undo a mistake.
 - `43_range_join.sql`: joining on a range instead of equality: grade bands with BETWEEN, tiers with a lower limit only, matching events to date periods, and the overlapping-bands gotcha.
+- `44_window_frames_rows_range.sql`: window frames: the default RANGE frame with tied values versus ROWS, moving sums, the LAST_VALUE surprise, and a centered moving average.
 
 ## Study notes (`notes/`)
 - `sql_study_notes.md`: six basic topics (SELECT, ORDER BY, JOIN, GROUP BY, HAVING, LEFT JOIN), each query run in SQLite with its real output.
