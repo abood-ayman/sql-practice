@@ -1,6 +1,6 @@
 # records_db
 
-A small made-up database for practicing SQL. It is inspired by the kind of site records I kept in Excel. All data is invented. Written with AI help (Rafeeq, my AI assistant) while I learn SQL, and run in SQLite.
+A small made-up database for practicing SQL. All data is invented. Written with AI help (Rafeeq, AI assistant of Abdullah), and run in SQLite.
 
 ## How the tables connect
 
