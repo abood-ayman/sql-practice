@@ -23,10 +23,10 @@ GROUP BY s.name;
 -- 7. Average units per day for each work type.
 SELECT work_type, AVG(units_done) AS avg_units FROM daily_reports GROUP BY work_type;
 
--- 8. Sites in Suez with a total above 20 units.
+-- 8. Sites in Tanta with a total above 20 units.
 SELECT s.name, SUM(d.units_done) AS total_units
 FROM daily_reports d JOIN sites s ON s.site_id = d.site_id
-WHERE s.city = 'Suez'
+WHERE s.city = 'Tanta'
 GROUP BY s.name
 HAVING SUM(d.units_done) > 20;
 
