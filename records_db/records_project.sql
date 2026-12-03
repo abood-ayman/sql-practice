@@ -24,9 +24,9 @@ CREATE TABLE welding_records (
 );
 
 INSERT INTO sites VALUES
-  (1, 'Site A', 'Suez'),
+  (1, 'Site A', 'Tanta'),
   (2, 'Site B', 'Port Said'),
-  (3, 'Site C', 'Suez');
+  (3, 'Site C', 'Tanta');
 
 INSERT INTO daily_reports (site_id, report_date, work_type, units_done) VALUES
   (1, '2026-11-01', 'excavation', 12),
