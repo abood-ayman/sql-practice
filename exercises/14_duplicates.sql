@@ -5,7 +5,7 @@
 
 CREATE TABLE contacts (id INTEGER PRIMARY KEY, email TEXT NOT NULL, city TEXT);
 INSERT INTO contacts (email, city) VALUES
- ('a@example.com','Suez'),('b@example.com','Cairo'),('a@example.com','Suez'),
+ ('a@example.com','Tanta'),('b@example.com','Cairo'),('a@example.com','Tanta'),
  ('c@example.com','Giza'),('b@example.com','Cairo'),('b@example.com','Cairo');
 
 -- 1. Which emails appear more than once, and how many times?
@@ -23,4 +23,4 @@ SELECT id, email, city FROM contacts ORDER BY id;
 
 -- 5. Stop it happening again: a UNIQUE index. The last statement fails on purpose.
 CREATE UNIQUE INDEX ux_contacts_email ON contacts(email);
-INSERT INTO contacts (email, city) VALUES ('a@example.com','Suez');
+INSERT INTO contacts (email, city) VALUES ('a@example.com','Tanta');
