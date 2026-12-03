@@ -24,8 +24,8 @@ CREATE TABLE reports_flat (
   report_date TEXT, units_done INTEGER
 );
 INSERT INTO reports_flat VALUES
- (1,'Site A','Suez','2026-11-01',12),
- (2,'Site A','Suez','2026-11-02',15),
+ (1,'Site A','Tanta','2026-11-01',12),
+ (2,'Site A','Tanta','2026-11-02',15),
  (3,'Site B','Port Said','2026-11-01',9);
 ```
 
