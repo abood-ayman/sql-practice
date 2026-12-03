@@ -1,8 +1,8 @@
 # SQL Server (T-SQL) and SQLite: common differences
 
-AI-assisted study notes. I am learning SQL. Why this note: SQL Server was named in all 5 junior database ads I read (see the LinkedIn post), but my practice files run in SQLite.
+AI-assisted study notes. Why this note: the practice files here run in SQLite, and SQL Server (T-SQL) is the other dialect this note covers.
 
-**What is tested and what is not.** The SQLite column was run in sqlite3 with made-up data. The SQL Server column is NOT run here (I have no SQL Server set up). It comes from my reading of the T-SQL syntax and should be checked against the Microsoft documentation before relying on it.
+**What is tested and what is not.** The SQLite column was run in sqlite3 with made-up data. The SQL Server column is NOT run here (no SQL Server was run for this repo). It comes from a reading of the T-SQL syntax and should be checked against the Microsoft documentation before relying on it.
 
 | Task | SQLite (tested) | SQL Server T-SQL (not run, check docs) |
 |---|---|---|
