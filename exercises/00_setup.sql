@@ -13,7 +13,7 @@ CREATE TABLE daily_reports (
 );
 
 INSERT INTO sites (site_id, name, city) VALUES
-  (1, 'Site A', 'Suez'),
+  (1, 'Site A', 'Tanta'),
   (2, 'Site B', 'Port Said');
 
 INSERT INTO daily_reports (site_id, report_date, units_done) VALUES
