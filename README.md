@@ -1,8 +1,8 @@
 # sql-practice
 
-My SQL and database learning log. I'm a Management Information Systems student learning databases and SQL step by step. This repo holds my practice exercises, study notes and a small records-tracking project.
+SQL and database practice log: SQL practice with made-up data. This repo holds practice exercises, study notes and a small records-tracking project.
 
-**About the AI help:** Rafeeq, my AI assistant, helps me write the practice files and notes. Each file says so, and every query was run in SQLite before it was committed. All data is made up. I am still learning, and I add my own solved exercises as I finish them.
+**About the AI help:** Rafeeq, AI assistant of Abdullah, wrote the practice files and notes. Each file says so, and every query was run in SQLite before it was committed. All data is made up.
 
 ## Start here (best files first)
 1. [`notes/sql_study_notes.md`](notes/sql_study_notes.md): the basics, each query run with its real output.
@@ -11,7 +11,7 @@ My SQL and database learning log. I'm a Management Information Systems student l
 4. [`notes/indexes_explain.md`](notes/indexes_explain.md): indexes with real EXPLAIN QUERY PLAN output.
 5. [`records_db/records_queries.sql`](records_db/records_queries.sql): 10 queries on a small records project.
 
-Everything was run in SQLite. Job ads I read mostly name SQL Server, which I have not run yet; see [`notes/sql_server_vs_sqlite.md`](notes/sql_server_vs_sqlite.md) for what I expect to differ (marked unverified).
+Everything was run in SQLite. SQL Server is not run here; see [`notes/sql_server_vs_sqlite.md`](notes/sql_server_vs_sqlite.md) for the expected differences (marked unverified).
 
 ## Plan (30 minutes a day)
 - Week 1: tables, rows, columns, primary keys. SELECT, WHERE, ORDER BY.
@@ -20,7 +20,7 @@ Everything was run in SQLite. Job ads I read mostly name SQL Server, which I hav
 - Week 4: a small records-tracking database (sites, daily reports, units) with 10 queries.
 
 ## Tracks (suggested study order)
-The exercises below are numbered in the order I wrote them. To study them in order of difficulty, follow a track. Numbers are exercise files; a few belong to more than one track. New files from 71 on say "Builds on" and "Next" at the top.
+The exercises below are numbered in the order they were written. To study them in order of difficulty, follow a track. Numbers are exercise files; a few belong to more than one track. New files from 71 on say "Builds on" and "Next" at the top.
 1. **Foundations:** 00, 01, 03, 04, 05, 07, 08, 25, 36, 49, with `notes/sql_study_notes.md`, `notes/joins_cheat_sheet.md` and `notes/database_design_basics.md`.
 2. **Reporting and windows:** 02, 09, 13, 17, 20, 23, 28, 30, 33, 35, 37, 44, 47, 50, 53, 59, 67, 69, 82, 83 (see `notes/reporting_and_windows_recap.md`).
 3. **Data quality and change:** 14, 16, 18, 24, 29, 31, 42, 51, 58, 64, 65, 66, 68, then 72, 73, 74 and 84 (copy checks, PASS/FAIL, checks as views, cleaning a messy feed).
@@ -129,6 +129,6 @@ The exercises below are numbered in the order I wrote them. To study them in ord
 - `reporting_and_windows_recap.md`: a guide to the reporting track: which exercise answers which question, the one-row-per-thing pattern, and the common gotchas (row multiplication, integer division, window before WHERE).
 
 ## Small project (`records_db/`)
-- `records_project.sql`: a small records-tracking database (sites, daily reports, welding records), inspired by the kind of records I kept in Excel during my PETROJET training. All data is made up.
+- `records_project.sql`: a small records-tracking database (sites, daily reports, welding records). The sample records come from a spreadsheet kept for practice. All data is made up.
 - `records_queries.sql`: 10 example queries on it, from SELECT and WHERE to GROUP BY, JOIN and HAVING.
 - `README.md` (in `records_db/`): an ER diagram of how the three tables connect, and what the project shows.
