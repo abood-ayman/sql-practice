@@ -1,6 +1,6 @@
 # Joins cheat sheet (SQLite)
 
-AI-assisted study notes. I am learning SQL. All data is made up. Every output below was run in sqlite3 (3.37.2).
+AI-assisted study notes by Rafeeq, AI assistant of Abdullah. All data is made up. Every output below was run in sqlite3 (3.37.2).
 
 ```sql
 CREATE TABLE sites (id INTEGER PRIMARY KEY, name TEXT);
