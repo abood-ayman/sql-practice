@@ -24,4 +24,4 @@ Written with AI help while I learn SQL. This note has no new queries. It links t
 4. Guard divisions with NULLIF and count with `COUNT(column)` after a LEFT JOIN, not `COUNT(*)`.
 
 ## Not covered yet
-Time zones, daylight saving, and SQL Server date functions (DATEDIFF, DATEADD). SQLite stores dates as text here, so none of that was tested.
+Time zones, daylight saving, and SQL Server date functions (DATEADD). DATEDIFF was run in `sql_server_vs_sqlite.md`; the rest was not tested.
