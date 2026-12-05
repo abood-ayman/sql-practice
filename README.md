@@ -11,7 +11,7 @@ SQL and database practice log: SQL practice with made-up data. This repo holds p
 4. [`notes/indexes_explain.md`](notes/indexes_explain.md): indexes with real EXPLAIN QUERY PLAN output.
 5. [`records_db/records_queries.sql`](records_db/records_queries.sql): 10 queries on a small records project.
 
-Everything was run in SQLite. SQL Server is not run here; see [`notes/sql_server_vs_sqlite.md`](notes/sql_server_vs_sqlite.md) for the expected differences (marked unverified).
+Everything was run in SQLite, except the SQL Server and PostgreSQL columns of [`notes/sql_server_vs_sqlite.md`](notes/sql_server_vs_sqlite.md), which were run on dbfiddle and link to the runs.
 
 ## Plan (30 minutes a day)
 - Week 1: tables, rows, columns, primary keys. SELECT, WHERE, ORDER BY.
@@ -25,7 +25,7 @@ The exercises below are numbered in the order they were written. To study them i
 2. **Reporting and windows:** 02, 09, 13, 17, 20, 23, 28, 30, 33, 35, 37, 44, 47, 50, 53, 59, 67, 69, 82, 83 (see `notes/reporting_and_windows_recap.md`).
 3. **Data quality and change:** 14, 16, 18, 24, 29, 31, 42, 51, 58, 64, 65, 66, 68, then 72, 73, 74 and 84 (copy checks, PASS/FAIL, checks as views, cleaning a messy feed).
 4. **Time and sequences:** 11, 12, 34, 38, 55, then 70, 71, 78, 79, 80 and 81 (see `notes/time_and_sequences_recap.md`; sessions, session metrics, sessions by country, sessions per day, 7-day moving average, week over week).
-5. **Interview and SQL Server prep:** 15, 27, 45, 46, 48, 62, 63, 75, 76, 77, with `notes/sql_quiz_gotchas.md`, `notes/clause_order_notes.md`, `notes/indexes_explain.md`, `notes/query_optimization_checklist.md` and `notes/sql_server_vs_sqlite.md` (SQL Server side not run yet).
+5. **Interview and SQL Server prep:** 15, 27, 45, 46, 48, 62, 63, 75, 76, 77, with `notes/sql_quiz_gotchas.md`, `notes/clause_order_notes.md`, `notes/indexes_explain.md`, `notes/query_optimization_checklist.md` and `notes/sql_server_vs_sqlite.md` (SQL Server and PostgreSQL sides run on dbfiddle, links inside).
 
 ## Practice exercises (`exercises/`)
 - `00_setup.sql`: first two practice tables and two starter exercises.
@@ -124,8 +124,8 @@ The exercises below are numbered in the order they were written. To study them i
 - `joins_cheat_sheet.md`: INNER vs LEFT JOIN, finding rows with no match, finding orphans, and COUNT(*) vs COUNT(col) after a LEFT JOIN, each with real output.
 - `sql_quiz_gotchas.md`: a six-question quiz with answers run in SQLite: COUNT(*) vs COUNT(col), NULL in comparisons, NOT IN with a NULL in the subquery, and integer division.
 - `clause_order_notes.md`: what runs first in a query (WHERE before GROUP BY before HAVING), why an aggregate cannot go in WHERE, and where aliases work in SQLite, each with real output.
-- `sql_server_vs_sqlite.md`: common differences between SQL Server (T-SQL) and SQLite (TOP vs LIMIT, ISNULL, LEN, DATEDIFF, IDENTITY). The SQLite side was run; the SQL Server side is not run here and is marked to check against the Microsoft docs.
-- `time_and_sequences_recap.md`: a guide to the time-and-sequences track: which exercise to open for which question, the one-row-per-day pattern behind them, and what is not covered yet (time zones, SQL Server date functions).
+- `sql_server_vs_sqlite.md`: common differences between SQL Server (T-SQL), PostgreSQL and SQLite (TOP vs LIMIT, ISNULL, LEN, DATEDIFF, IDENTITY). All three were run: SQLite in sqlite3, SQL Server 2022 and PostgreSQL 17 on dbfiddle, links in the note. Only the Variables row is still not run.
+- `time_and_sequences_recap.md`: a guide to the time-and-sequences track: which exercise to open for which question, the one-row-per-day pattern behind them, and what is not covered yet (time zones, SQL Server date functions other than DATEDIFF).
 - `reporting_and_windows_recap.md`: a guide to the reporting track: which exercise answers which question, the one-row-per-thing pattern, and the common gotchas (row multiplication, integer division, window before WHERE).
 
 ## Small project (`records_db/`)
