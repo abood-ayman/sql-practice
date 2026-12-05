@@ -38,4 +38,4 @@ Answer: `2`. The subquery returns 1 and 3 with no NULL, so NOT IN works. The row
 Answer: `2  2.5  2`. Two whole numbers divide as whole numbers in SQLite. Make one of them a decimal to get 2.5.
 
 ## Still to learn
-How other databases (SQL Server, PostgreSQL) treat these cases. I only ran SQLite.
+How other databases (SQL Server, PostgreSQL) treat these cases. The quiz cases here were run in SQLite; the same cases were run on SQL Server 2022 and PostgreSQL 17 on dbfiddle (links in `sql_server_vs_sqlite.md`).
