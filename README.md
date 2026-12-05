@@ -27,6 +27,13 @@ The exercises below are numbered in the order they were written. To study them i
 4. **Time and sequences:** 11, 12, 34, 38, 55, then 70, 71, 78, 79, 80 and 81 (see `notes/time_and_sequences_recap.md`; sessions, session metrics, sessions by country, sessions per day, 7-day moving average, week over week).
 5. **Interview and SQL Server prep:** 15, 27, 45, 46, 48, 62, 63, 75, 76, 77, with `notes/sql_quiz_gotchas.md`, `notes/clause_order_notes.md`, `notes/indexes_explain.md`, `notes/query_optimization_checklist.md` and `notes/sql_server_vs_sqlite.md` (SQL Server and PostgreSQL sides run on dbfiddle, links inside).
 
+## How the files were run
+Each SQL file was run on its own, on a fresh SQLite database with the sqlite3 shell (version 3.37.2); the shell carries on after an error. 81 of the 87 SQL files (85 in `exercises/`, 2 in `records_db/`) run with no errors once the tables they need are loaded. The other 6 contain one or two statements that fail on purpose to show a constraint or trigger refusing a row; each is marked in the file with a comment.
+
+- Load `records_db/records_project.sql` first, then run: `01`, `02`, `03`, `04`, `05`, `06` and `records_db/records_queries.sql`. (`03` and `06` also work after `00_setup.sql`.)
+- Every other file makes its own tables and can be run alone.
+- Fail on purpose: `10_triggers_generated`, `14_duplicates`, `25_foreign_keys_on_delete` (two statements), `54_type_affinity_sqlite`, `55_overlap_double_booking`, `57_savepoints`.
+
 ## Practice exercises (`exercises/`)
 - `00_setup.sql`: first two practice tables and two starter exercises.
 - `01_joins_subqueries.sql`: 6 JOIN and subquery queries on the records database (INNER and LEFT JOIN, IS NULL, IN, subquery in WHERE).
