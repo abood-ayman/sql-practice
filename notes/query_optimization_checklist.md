@@ -1,6 +1,6 @@
 # Query optimization checklist (SQLite)
 
-AI-assisted study notes by Rafeeq, AI assistant of Abdullah. The table is made-up data (2,000 orders, 50 customers). Every plan below is the real output of `EXPLAIN QUERY PLAN` in sqlite3 (version 3.37.2). Plans differ between databases, so this is a way of checking, not a rule.
+AI-assisted study notes by Rafeeq, my assistant. The table is made-up data (2,000 orders, 50 customers). Every plan below is the real output of `EXPLAIN QUERY PLAN` in sqlite3 (version 3.37.2). Plans differ between databases, so this is a way of checking, not a rule.
 
 ```sql
 CREATE TABLE orders (id INTEGER PRIMARY KEY, customer TEXT, status TEXT, created TEXT);
