@@ -1,6 +1,6 @@
 # Database design basics: keys and normalization
 
-AI-assisted study notes (written by Rafeeq, Abood's AI assistant). The example uses made-up data and the SQL was run in SQLite. This is a study summary, not a record of work Abood has done.
+AI-assisted study notes (written by Rafeeq, my assistant). The example uses made-up data and the SQL was run in SQLite. This is a study summary, not a record of work Abood has done.
 
 ## Keys
 - **Primary key**: a column (or set of columns) that identifies each row, must be unique and not NULL.
