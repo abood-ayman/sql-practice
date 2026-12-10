@@ -1,6 +1,6 @@
 # SQL study notes (AI-assisted)
 
-Written by Rafeeq, an AI assistant, as study notes for Abdullah, who is learning SQL. They follow the basic topics of beginner courses such as SQLBolt. They are not a record of exercises Abdullah finished.
+Written by Rafeeq, my assistant, as study notes for me while I learn SQL. They follow the basic topics of beginner courses such as SQLBolt. They are not a record of exercises Abdullah finished.
 
 Every query below was run in sqlite3 on the made-up data in `records_db/records_project.sql`. The output shown is the real output.
 
