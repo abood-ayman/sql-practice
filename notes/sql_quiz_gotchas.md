@@ -1,6 +1,6 @@
 # SQL quiz: six gotchas (SQLite)
 
-AI-assisted study notes by Rafeeq, AI assistant of Abdullah. Try to guess each answer before you read it. All data is made up. Every output was run in sqlite3 (3.37.2).
+AI-assisted study notes by Rafeeq, my assistant. Try to guess each answer before you read it. All data is made up. Every output was run in sqlite3 (3.37.2).
 
 ```sql
 CREATE TABLE t (a INTEGER, b TEXT);
