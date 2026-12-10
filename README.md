@@ -2,7 +2,7 @@
 
 SQL and database practice log: SQL practice with made-up data. This repo holds practice exercises, study notes and a small records-tracking project.
 
-**About the AI help:** Rafeeq, my assistant, wrote the practice files and notes. Each file says so, and every query was run in SQLite before it was committed. All data is made up.
+**About the AI help:** my team helped me write the practice files and notes. Each file says so, and every query was run in SQLite before it was committed. All data is made up.
 
 ## Start here (best files first)
 1. [`notes/sql_study_notes.md`](notes/sql_study_notes.md): the basics, each query run with its real output.
